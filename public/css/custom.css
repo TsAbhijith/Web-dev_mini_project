@@ -1,0 +1,15 @@
+/* Custom CSS for even card sizes */
+.card-equal-height {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card-equal-height .card-body {
+    flex-grow: 1;
+}
+
+.card-equal-height .card-img-top {
+    height: 200px; /* Adjust as needed */
+    object-fit: cover;
+}
